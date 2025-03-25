@@ -10,5 +10,5 @@ From the Firebal description: Each creature in a 20-foot-radius sphere centered 
 * From within the fireball spell skill add a Signal Emit mechanic to the `Area Target` and set the signal to: `signalSavingThrow-dex-fireball`
 * Inside the 'core-savingthrow-dex-fireball' skill locate the `Saving Throw Value Condition`.
 * Under the `Saving Throw Value Condition` as a child component of the `Took Skill Damage Trigger Mechanic` add the Buff Mechanic.
-* The Buff Mechanic settings: Set `Immediate: True` and set `Value: .5
+* The Buff Mechanic settings: Set `Immediate: True` and set `Value: .5`
 
