@@ -5,7 +5,7 @@ Some spells use saving throws to determine if the effects of the spell are parti
 From the Firebal description: Each creature in a 20-foot-radius sphere centered on that point must make a Dexterity saving throw.
 * Fireball uses a dexterity saving throw
 * In the editor find the `core-savingthrow-dex` template and make a duplicate
-* Rename the duplicate 'core-savingthrow-dex-fireball'
+* Rename the duplicate `core-savingthrow-dex-fireball`
 * Look at the Fireball spell provided.
 * From within the fireball spell skill add a Signal Emit mechanic to the `Area Target` and set the signal to: `signalSavingThrow-dex-fireball`
 * Inside the 'core-savingthrow-dex-fireball' skill locate the `Saving Throw Value Condition`.
