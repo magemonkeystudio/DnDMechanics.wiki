@@ -7,8 +7,11 @@ The plugin file downloads are just the files, not the jar, you'll need to make s
 * If you are helping with creating the skills you can also download the SRD pdf files
 
 ## Give Yourself Items for Testing
+In the Divinity files that I provided you will need a weapon and a chestplate.
+The chestplate needs to be worn by the player you are testing on.
 * `/itemgen get <name>`
 
-## Spawn a Mob for Testing
+## Spawn a Mythic Mob for Testing
+If you attack a mob it needs to be one of the MythicMobs provided in these files. Their armor class is set in the files we have provided.
 * `/mm mobs spawn <name>`
 
