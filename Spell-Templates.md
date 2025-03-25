@@ -1,8 +1,8 @@
 ## Saving Throw Spells
 Some spells use saving throws to determine if the effects of the spell are partially resisted or fully resisted. When a spell calls for a saving throw it will say which ability score the saving throw is intended for.
 
-**I'm going to use Fireball as our example:**
-Each creature in a 20-foot-radius sphere centered on that point must make a Dexterity saving throw.
+**I'm going to use Fireball as our example:**  
+From the Firebal description: Each creature in a 20-foot-radius sphere centered on that point must make a Dexterity saving throw.
 * Fireball uses a dexterity saving throw
 * In the editor find the `core-savingthrow-dex` template and make a duplicate
 * Rename the duplicate 'core-savingthrow-dex-fireball'
