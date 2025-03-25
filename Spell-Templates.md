@@ -11,4 +11,5 @@ From the Firebal description: Each creature in a 20-foot-radius sphere centered 
 * Inside the 'core-savingthrow-dex-fireball' skill locate the `Saving Throw Value Condition`.
 * Under the `Saving Throw Value Condition` as a child component of the `Took Skill Damage Trigger Mechanic` add the Buff Mechanic.
 * The Buff Mechanic settings: Set `Immediate: True` and set `Value: .5`
+* Fireball gives 50% resistance, but if the saving throw completely blocks the damage, then you would replace the buff mechanic with the cancel mechanic.
 
