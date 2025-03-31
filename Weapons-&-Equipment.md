@@ -80,7 +80,7 @@ Damage: 2-8 Slashing
 
 ### Lore-Based AC Reading
 
-The plugin reads Armor Class directly from item lore:
+The plugin reads Armor Class and Type directly from item lore:
 
 ```
 Armor Class: <number>  
@@ -146,6 +146,6 @@ To ensure full compatibility, custom items must include:
 
 ## Troubleshooting
 
-- Verify item meets class requirements  
+- Make sure the Chestplate properly defines the Armor Class
 - Check character level against item tier  
 - Review server logs for equipment restrictions  
