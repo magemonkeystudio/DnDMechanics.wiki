@@ -7,12 +7,16 @@ Welcome to the **DnDMechanics** plugin documentation! This wiki will guide you t
 ## Quick Links
 
 - [Installation](Installation)
+- [Attack Rolls](Attack Rolls)
 - [Configuration](Configuration)
 - [Commands](Commands)
-- [Conditions System](Conditions-System)
-- [Combat Mechanics](Combat-Mechanics)
-- [Dice Rolling](Dice-Rolling)
+- [Permissions](Permissions)
+- [Effects System](Effects-System)
+- [Flag System](Flag-System)
+- [Damage Types](Damage-Types)
 - [Respec System](Respec-System)
+- [Saving Throws](Saving-Throws)
+- [Spell Attacks](Spell-Attacks)
 
 ---
 
@@ -22,9 +26,8 @@ Welcome to the **DnDMechanics** plugin documentation! This wiki will guide you t
 
 ### Key Features
 
-- Comprehensive D&D condition effects
-- Advanced combat mechanics
-- D&D-style dice rolling commands
+- Comprehensive D&D condition effects (Blinded, Charm, etc)
+- Advanced combat mechanics (Attack Rolls, Saving Throws, etc)
 - Skill point respec system
 - Extensive integration and placeholder support
 
