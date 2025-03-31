@@ -1,17 +1,37 @@
-## Getting Started
-The downloads are located on our discord server in the dev builds channel.
+# DnDMechanics Plugin Wiki
 
-The plugin file downloads are just the files, not the jar, you'll need to make sure you have working jars for Spigot/Paper 1.21.4.
-* Download the plugin files (fabled, divinity, and mythicmobs)
-* Download the resource pack
-* If you are helping with creating the skills you can also download the SRD pdf files
+Welcome to the **DnDMechanics** plugin documentation! This wiki will guide you through installing, configuring, and using the **DnDMechanics** plugin to bring an immersive **Dungeons & Dragons** experience to your Minecraft server.
 
-## Give Yourself Items for Testing
-In the Divinity files that I provided you will need a weapon and a chestplate.
-The chestplate needs to be worn by the player you are testing on.
-* `/itemgen get <name>`
+---
 
-## Spawn a Mythic Mob for Testing
-If you attack a mob it needs to be one of the MythicMobs provided in these files. Their armor class is set in the files we have provided.
-* `/mm mobs spawn <name>`
+## Quick Links
 
+- [Installation](Installation.md)
+- [Configuration](Configuration.md)
+- [Commands](Commands.md)
+- [Conditions System](Conditions-System.md)
+- [Combat Mechanics](Combat-Mechanics.md)
+- [Dice Rolling](Dice-Rolling.md)
+- [Respec System](Respec-System.md)
+
+---
+
+## Overview
+
+**DnDMechanics** is a Minecraft plugin that integrates directly with the **Fabled Skills Plugin** to deliver authentic **Dungeons & Dragons 5th Edition** mechanics, offering a deep and engaging RPG experience.
+
+### Key Features
+
+- Comprehensive D&D condition effects
+- Advanced combat mechanics
+- D&D-style dice rolling
+- Skill point respecs
+- Placeholders and integration with other plugins
+
+---
+
+## Requirements
+
+- Minecraft Server running **Spigot** or **Paper**
+- **Java 17+**
+- [Fabled Skills Plugin](https://www.spigotmc.org/resources/fabled.XXXXX/)
