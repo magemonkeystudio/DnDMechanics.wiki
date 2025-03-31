@@ -17,6 +17,7 @@ Welcome to the **DnDMechanics** plugin documentation! This wiki will guide you t
 - [Respec System](Respec-System)
 - [Saving Throws](Saving-Throws)
 - [Spell Attacks](Spell-Attacks)
+- [Time Scale](Time-Scale)
 
 ---
 
