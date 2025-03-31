@@ -1,3 +1,5 @@
+These are the Damage Types you need to have setup in Divinity.
+
 | Damage Type | Damage Mechanic      | Buff Mechanic (Damage)       | Buff Mechanic (Defense)       |
 |------------|----------------------|-----------------------------|-------------------------------|
 | Slashing   | DIVINITY_slashing     | DIVINITY_damage_slashing     | DIVINITY_defense_slashing      |
