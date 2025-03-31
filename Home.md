@@ -16,6 +16,7 @@ Welcome to the **DnDMechanics** plugin documentation! This wiki will guide you t
 - [Damage Types](Damage-Types)
 - [Respec System](Respec-System)
 - [Saving Throws](Saving-Throws)
+- [Signal Guide](Signal-Guide)
 - [Spell Attacks](Spell-Attacks)
 - [Time Scale](Time-Scale)
 - [Weapons & Equipment](Weapons-Equipment)
