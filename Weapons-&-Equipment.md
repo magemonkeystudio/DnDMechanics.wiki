@@ -147,5 +147,3 @@ To ensure full compatibility, custom items must include:
 ## Troubleshooting
 
 - Make sure the Chestplate properly defines the Armor Class
-- Check character level against item tier  
-- Review server logs for equipment restrictions  
