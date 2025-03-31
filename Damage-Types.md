@@ -1,4 +1,4 @@
-These are the Damage and Defense Types if you are using our Divinity files.
+These are the damage and defense types to use in Fabled's editor if you are using our Divinity files.
 
 | Damage Type | Damage Mechanic      | Buff Mechanic (Damage)       | Buff Mechanic (Defense)       |
 |------------|----------------------|-----------------------------|-------------------------------|
