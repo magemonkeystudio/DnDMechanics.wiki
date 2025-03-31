@@ -18,6 +18,7 @@ Welcome to the **DnDMechanics** plugin documentation! This wiki will guide you t
 - [Saving Throws](Saving-Throws)
 - [Spell Attacks](Spell-Attacks)
 - [Time Scale](Time-Scale)
+- [Weapons & Equipment](Weapons-Equipment)
 
 ---
 
