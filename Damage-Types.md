@@ -1,4 +1,4 @@
-These are the Damage Types you need to have setup in Divinity.
+These are the Damage and Defense Types if you are using our Divinity files.
 
 | Damage Type | Damage Mechanic      | Buff Mechanic (Damage)       | Buff Mechanic (Defense)       |
 |------------|----------------------|-----------------------------|-------------------------------|
