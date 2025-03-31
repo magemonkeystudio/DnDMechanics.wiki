@@ -6,18 +6,18 @@ Welcome to the **DnDMechanics** plugin documentation! This wiki will guide you t
 
 ## Quick Links
 
-- [Installation](Installation)
-- [Attack Rolls](Attack-Rolls)
-- [Configuration](Configuration)
-- [Commands](Commands)
-- [Permissions](Permissions)
-- [Effects System](Effects-System)
-- [Flag System](Flag-System)
-- [Damage Types](Damage-Types)
-- [Respec System](Respec-System)
-- [Signal Guide](Signal-Guide)
-- [Time Scale](Time-Scale)
-- [Weapons & Equipment](Weapons-Equipment)
+- [Installation](Installation) - Setup instructions for your server
+- [Attack Rolls](Attack-Rolls) - How attack rolls work and their mechanics
+- [Configuration](Configuration) - Configure plugin settings and options
+- [Commands](Commands) - List of available commands for players and admins
+- [Permissions](Permissions) - Permission nodes for all features
+- [Effects System](Effects-System) - Overview of D&D condition effects
+- [Flag System](Flag-System) - How advantage/disadvantage flags work
+- [Damage Types](Damage-Types) - Information about damage types in combat
+- [Respec System](Respec-System) - Character skill point reset system
+- [Signal Guide](Signal-Guide) - How to create signals for saving throws and spell attacks
+- [Time Scale](Time-Scale) - How game time relates to D&D mechanics
+- [Weapons & Equipment](Weapons-Equipment) - Weapon and armor implementation
 
 ---
 
