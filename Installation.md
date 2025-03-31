@@ -20,6 +20,7 @@ By default, the plugin uses file-based storage. To enable MySQL storage:
 2. Open the `config.yml` file.
 3. Edit the MySQL section with your database details:
 
+<pre>
 mysql:
   enabled: true
   host: localhost
@@ -27,6 +28,7 @@ mysql:
   database: dnd_database
   username: your_username
   password: your_password
+</pre>
 
 ### Step 3: Restart Your Server
 - Restart your server to load DnDMechanics.
