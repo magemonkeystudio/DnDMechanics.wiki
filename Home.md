@@ -1,37 +1,37 @@
 # DnDMechanics Plugin Wiki
 
-Welcome to the **DnDMechanics** plugin documentation! This wiki will guide you through installing, configuring, and using the **DnDMechanics** plugin to bring an immersive **Dungeons & Dragons** experience to your Minecraft server.
+Welcome to the **DnDMechanics** plugin documentation! This wiki will guide you through installing, configuring, and using **DnDMechanics** to create an immersive **Dungeons & Dragons** experience on your Minecraft server.
 
 ---
 
 ## Quick Links
 
-- [Installation](Installation.md)
-- [Configuration](Configuration.md)
-- [Commands](Commands.md)
-- [Conditions System](Conditions-System.md)
-- [Combat Mechanics](Combat-Mechanics.md)
-- [Dice Rolling](Dice-Rolling.md)
-- [Respec System](Respec-System.md)
+- [Installation](Installation)
+- [Configuration](Configuration)
+- [Commands](Commands)
+- [Conditions System](Conditions-System)
+- [Combat Mechanics](Combat-Mechanics)
+- [Dice Rolling](Dice-Rolling)
+- [Respec System](Respec-System)
 
 ---
 
 ## Overview
 
-**DnDMechanics** is a Minecraft plugin that integrates directly with the **Fabled Skills Plugin** to deliver authentic **Dungeons & Dragons 5th Edition** mechanics, offering a deep and engaging RPG experience.
+**DnDMechanics** is a Minecraft plugin designed specifically to integrate with the **Fabled Skills Plugin**, delivering authentic **Dungeons & Dragons 5th Edition** gameplay mechanics directly to your server. With it, you'll have the tools to build a deep and engaging RPG experience.
 
 ### Key Features
 
 - Comprehensive D&D condition effects
 - Advanced combat mechanics
-- D&D-style dice rolling
-- Skill point respecs
-- Placeholders and integration with other plugins
+- D&D-style dice rolling commands
+- Skill point respec system
+- Extensive integration and placeholder support
 
 ---
 
 ## Requirements
 
 - Minecraft Server running **Spigot** or **Paper**
-- **Java 17+**
-- [Fabled Skills Plugin](https://www.spigotmc.org/resources/fabled.XXXXX/)
+- **Java 17 or higher**
+- **Fabled Skills Plugin** (**Required Dependency**)
