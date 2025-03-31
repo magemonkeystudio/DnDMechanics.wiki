@@ -7,7 +7,7 @@ Welcome to the **DnDMechanics** plugin documentation! This wiki will guide you t
 ## Quick Links
 
 - [Installation](Installation)
-- [Attack Rolls](Attack Rolls)
+- [Attack Rolls](Attack-Rolls)
 - [Configuration](Configuration)
 - [Commands](Commands)
 - [Permissions](Permissions)
