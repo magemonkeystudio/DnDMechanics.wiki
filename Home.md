@@ -38,4 +38,5 @@ Welcome to the **DnDMechanics** plugin documentation! This wiki will guide you t
 
 - Minecraft Server running **Spigot** or **Paper**
 - **Java 17 or higher**
-- **Fabled Skills Plugin** (**Required Dependency**)
+- **Fabled ** (**Required Dependency**)
+- **Placeholder API ** (**Optional**) Required to show amount of players Respec's in PAPI
