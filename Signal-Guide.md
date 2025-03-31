@@ -1,5 +1,3 @@
-# Signals Guide
-
 This guide explains how to use the signal system in DnDMechanics to create authentic D&D spell mechanics, such as spell attacks and saving throws.
 
 ## Understanding DnDMechanics Signals
